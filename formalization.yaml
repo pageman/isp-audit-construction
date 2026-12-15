@@ -59,17 +59,31 @@ sources:
       redistributed in this repository. Each hypothesis these propositions use is written out
       in the statement, and its correspondence with the artifact is recorded in README.md.
     author_endorsement: "not-contacted"
-  - title: "The first package of the audit: ten scalar certificates (isp-audit-palomar)"
+  - title: "The construction-level propositions of this package (IspAudit2)"
     authors:
       - "Paul Pajo"
-    id: "https://github.com/pageman/isp-audit-palomar/tree/96aacc76a6d683534762c29065c3b1885152d540"
-    type: "other"
-    relationship: "background"
+    id: "https://github.com/pageman/isp-audit-construction/tree/804923c6666c8e657eb85bcc395e9dd0a9b7465a/IspAudit2"
+    type: "original-proof"
+    relationship: "other"
     note: >-
-      The earlier submission of the same audit. It is not replaced and not retracted: the ten
-      scalar certificates remain a citable part of the audit. This package is the response to
-      the review that submission received.
+      The seventeen propositions and their proofs are first presented by this formalization: no
+      earlier formalization states them. They are audit statements about the audited
+      construction, not claims of new mathematics, and they neither assert nor deny the
+      audited theorem. Several of them restate, at the level of the construction's own objects,
+      facts that the first package of this audit already certified; those are re-derived here,
+      independently, without importing that package or the audited artifact.
     author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/pageman/isp-audit-palomar/tree/96aacc76a6d683534762c29065c3b1885152d540"
+    relationship: "builds-on"
+    note: >-
+      The first package of the same audit: ten scalar certificates, submitted to this registry
+      on 14 December 2026, verified by the registry's own run, then reviewed and not registered.
+      It is not replaced and not retracted; the ten certificates remain a citable part of the
+      audit. This package does not import it -- the Challenge imports Mathlib only -- and it
+      restates some of its facts at the level of the construction's own objects, and adds the
+      consequences about the construction that the first package does not reach.
 
 classification:
   arxiv:

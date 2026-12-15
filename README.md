@@ -21,7 +21,7 @@ operators, its dimension bookkeeping and its limit sequence**.
   isp-hilbert-spaces, at commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b (Apache-2.0).
 * **The audit** — the formalization-audit-isp bundle, and the paper *Auditing AI-generated
   Lean 4 formalizations*, Zenodo record
-  [10.5281/zenodo.25213525](https://doi.org/10.5281/zenodo.25213525).
+  [10.5281/zenodo.25217583](https://doi.org/10.5281/zenodo.25217583).
 
 ## The propositions
 
