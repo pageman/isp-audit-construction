@@ -1,0 +1,37 @@
+# Palomar's own mechanical preflight, called from this repository.
+#
+# Both the uses-reference and the pipeline_commit input carry the same full commit of
+# PalomarRegistry/PalomarSubmission, as the registry's instructions require.  request_id must be
+# exactly twelve lowercase alphanumeric characters.  The options JSON carries the
+# repository-relative Comparator path and the authorization relationship; the project sits at the
+# repository root and the metadata at the default formalization.yaml, so no project_path or
+# formalization_metadata_path is needed.
+name: palomar-preflight
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'IspAudit2/**'
+      - 'comparator.json'
+      - 'formalization.yaml'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - 'lean-toolchain'
+      - '.github/workflows/palomar-preflight.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: ispauditcon2
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

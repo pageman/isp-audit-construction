@@ -1,0 +1,30 @@
+{
+  "challenge_module": "IspAudit2.Challenge",
+  "solution_module": "IspAudit2.Solution",
+  "theorem_names": [
+    "IspAudit2.fibers_mean_sq",
+    "IspAudit2.fibers_chebyshev",
+    "IspAudit2.fibers_good_estimate",
+    "IspAudit2.fibers_paper_step",
+    "IspAudit2.reach_dim_needed",
+    "IspAudit2.reach_dimension_growth",
+    "IspAudit2.reach_second_level",
+    "IspAudit2.reach_announcement_permits_failure",
+    "IspAudit2.reach_requirement_sustains_growth",
+    "IspAudit2.limit_delta_lower_bound",
+    "IspAudit2.limit_artefact_contradiction",
+    "IspAudit2.limit_paper_contradiction",
+    "IspAudit2.limit_contradiction_thresholds",
+    "IspAudit2.transfer_interface_extends",
+    "IspAudit2.transfer_exact_on_dense_union",
+    "IspAudit2.transfer_vanishing_error_suffices",
+    "IspAudit2.transfer_error_alone_does_not_suffice"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
